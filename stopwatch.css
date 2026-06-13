@@ -1,0 +1,87 @@
+@import url("https://fonts.googleapis.com/css2?family=Jersey+10&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(255, 255, 255);
+}
+
+h1 {
+  font-family: monospace;
+  font-size: 60px;
+}
+
+.container {
+  padding: 40px 40px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  transition: 0.4s;
+}
+
+.container:hover {
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.568);
+}
+
+.container .display {
+  font-size: 50px;
+  font-family: monospace;
+  font-weight: bold;
+}
+
+.btn {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.btn button {
+  padding: 12px 30px;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  transition: 0.3s;
+  cursor: pointer;
+  font-size: 24px;
+}
+
+.btn button:hover {
+  transform: scale(1.1);
+}
+
+.btn button:nth-child(2) {
+  background-color: red;
+}
+
+.btn button:nth-child(2):hover {
+  background-color: rgb(161, 0, 0);
+}
+
+.btn button:nth-child(1):hover {
+  background-color: rgb(0, 80, 0);
+}
+
+.btn button:nth-child(1) {
+  background-color: green;
+}
+
+.btn button:nth-child(3) {
+  background-color: blue;
+}
+
+.btn button:nth-child(3):hover {
+  background-color: rgb(0, 0, 143);
+}

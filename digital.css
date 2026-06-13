@@ -1,0 +1,48 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: poppins;
+}
+
+.container {
+  background: linear-gradient(45deg, #08001f, #30197d);
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  color: white;
+  justify-content: center;
+  align-items: center;
+}
+
+.clock {
+  width: 400px;
+  height: 400px;
+  background-color: rgba(235, 0, 255, 0.11);
+  backdrop-filter: blur(40px);
+  color: white;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  border: 1px solid #ffffff34;
+}
+
+span {
+  position: relative;
+  margin: 0 10px;
+}
+
+#hrs::before,
+#min::before,
+#sec::before {
+  position: absolute;
+  content: attr(data-label);
+  bottom: -10px;
+  font-size: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+}
