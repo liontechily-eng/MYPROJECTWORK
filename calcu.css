@@ -8,16 +8,17 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: white;
 }
 
 input {
-  height: 50px;
-  border: 1px solid gray;
+  height: 60px;
+  border: none;
   border-radius: 10px;
   text-align: right;
   padding: 0 20px;
   outline: none;
+  background-color: rgb(214, 214, 214);
 }
 
 .container {
@@ -36,7 +37,7 @@ input {
     "btn1 btn2 btn3 btn-d"
     "btn4 btn5 btn6 btn-t"
     "btn7 btn8 btn9 btn-a"
-    "btn-ce btn-de btn-m btn-e";
+    "btn-ze btn-ce btn-m btn-e";
   grid-template-rows: 50px 50px 50px 50px;
 }
 
@@ -45,9 +46,7 @@ button {
   border-radius: 10px;
   border: none;
   color: black;
-  box-shadow:
-    0 0 5px #00ff00,
-    0 0 10px #00ff00;
+  box-shadow: 0 0 5px #b1b1b1;
   transition: 0.2s;
 }
 
